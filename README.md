@@ -7,4 +7,5 @@ Este repositorio sirve como buzón de sugerencias y seguimiento de errores para 
 ---
 
 Puedes ver las sugerencias actuales aquí: https://github.com/njord224/MVD_Public/issues
+
 Puedes crear una segerencia aquí: https://github.com/njord224/MVD_Public/issues/new/choose
